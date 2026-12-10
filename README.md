@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 > **[NVIDIA/Megatron-LM #10232](https://github.com/NVIDIA/Megatron-LM/issues/10232) [BUG] DirectHFSFTDatasetBuilder sizes cyclic/batch splits by schedule samples, not epoch length** 
 >
-> ![bug](https://img.shields.io/badge/bug-d73a4a?style=flat-square) ![community-request](https://img.shields.io/badge/community--request-0969da?style=flat-square) 
+> <img src="https://img.shields.io/badge/bug-d73a4a?style=flat" alt="bug"> <img src="https://img.shields.io/badge/community--request-0969da?style=flat" alt="community-request"> &nbsp;
 > 
 > Found that the SFT dataset reported its length as the total training sample count instead of its real size, so the `cyclic/batch` sampler never reshuffled data between epochs.
 >
